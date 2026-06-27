@@ -2,6 +2,8 @@
 
 A replication kit for running a marketing team (or any knowledge team) on a shared, agent-operated second brain that humans and AI edit together, without the AI inventing facts.
 
+> The story behind it, why each layer exists and what broke before it did, is in **[The Traction Point](https://thetractionpoint.substack.com/)**: *Build with Claude Code for PMMs #1.5 — The Governed Second Brain*.
+
 This is not a note-taking template. It is an **operating system**: a plain-markdown vault that a dozen people and a handful of agents share, where state is written, routed, validated, and acted on. It ships the architecture, the routing model, the loading discipline, the agent design, and the governance loops. It does **not** ship anyone's proprietary content or copy/messaging engines. You bring those.
 
 > A knowledge base is something you consult. An operating system is something you run.
