@@ -1,0 +1,2 @@
+{"run_id":"r-20260101-090000-001","ts_end":"2026-01-01T09:00:00Z","user":"sample","agent":"example","skill":"copy","task":"sample nurture emails","type":"email-campaign","project":null,"status":"produced","validator":"ship-ready 9.0","rounds":2,"tokens":null,"artifact":"Drafts/sample-emails.md"}
+{"run_id":"r-20260101-100000-002","ts_end":"2026-01-01T10:00:00Z","user":"sample","agent":"example","skill":"messaging","task":"sample brief","type":"brief","project":null,"status":"produced","validator":null,"rounds":1,"tokens":null,"artifact":"Briefs/sample-brief.md"}

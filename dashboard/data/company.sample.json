@@ -1,0 +1,19 @@
+{
+  "generated": "2026-01-01T00:00:00+00:00",
+  "counts": {
+    "context": 0,
+    "intelligence": 0,
+    "departments": 0,
+    "skills": 0
+  },
+  "canon_freshness": [
+    {"file": "icp.md", "updated": "2026-01-01"},
+    {"file": "differentiation.md", "updated": "2026-01-01"},
+    {"file": "proof-and-claims.md", "updated": "2026-01-01"}
+  ],
+  "queue": {
+    "open": 0,
+    "overdue": 0,
+    "awaiting_signoff": 0
+  }
+}

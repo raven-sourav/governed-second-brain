@@ -1,0 +1,29 @@
+# Secrets and credentials
+.env
+.env.*
+*.key
+*.pem
+credentials/
+secrets/
+
+# Obsidian local/workspace state (keep config, drop per-machine state)
+.obsidian/workspace*
+.obsidian/cache
+.trash/
+
+# Real data you fill in locally (the kit ships empty; do not commit your canon to a public fork)
+# Uncomment these in a PRIVATE fork that holds real content:
+# vault/Context/
+# vault/Intelligence/
+# vault/_system/ai-usage/raw/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+
+# Dashboard build output
+dashboard/dist/
+dashboard/**/node_modules/
+**/__pycache__/
+*.pyc
